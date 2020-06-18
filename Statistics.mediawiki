@@ -1,15 +1,15 @@
 {|
-!..............!!Mining Lv!!...Uses!!...Mining Speed!!...Damage!!....Enchant!!..From
+! Material !! Mining Lv !! Uses !! Mining Speed !! Damage !! Enchant !! From
 |-
 | Tungsten ||2 [L2] || 1320 || x4.5 || 2 || 6 || ST  
 |-
 |Tungsten Carbide || 2 || 1360 || x15 || 3 || 12 || ST  
 |-
-| Valfram ......... 3 ...... 1420 .... x15 ......... 3 ...... 12 .... ST  
+| Valfram || 3 || 1420 || x15 || 3 || 12 || ST  
 |-
-| Tungsten Steel .. 2 ...... 1680 .... x10 ......... 3 ...... 8 ..... ST  
+| Tungsten Steel || 2 || 1680 || x10 || 3 || 8 || ST  
 |-
-| Prasinos ........ 4 ...... 2640 .... x13 ......... 5 ...... 9 ..... ST  
+| Prasinos || 4 || 2640 || x13 || 5 || 9 || ST  
 |}  
 
 {|
