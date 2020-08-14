@@ -1,3 +1,4 @@
+==Tools==
 {|
 ! Material !! Mining Lv !! Uses !! Mining Speed !! Damage !! Enchant !! From
 |-
@@ -12,6 +13,7 @@
 | Prasinos || 4 || 2640 || x13 || 5 || 9 || ST  
 |}  
 
+==Armor==
 {|
 !Material !! Ench !! Dur !! Helm Def !! Chest Def !! Leg Def !! Boot Def  
 |-
