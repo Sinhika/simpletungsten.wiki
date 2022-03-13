@@ -2,7 +2,7 @@
 {|
 !Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
 |-
-| Tungsten Ore || 2 || 
+| Tungsten Ore || 2 || 4.0 || 10.0 || 0 || 5 || 5 || -58 to 18 || raw tungsten
 |}  
 Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=modded picks.  
 
@@ -10,11 +10,15 @@ Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=d
 {|
 !Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
 |-
-| Tungsten Block || 2 ||
-| Tungsten Carbide Block || 2 ||
-| Tungsten Steel Block || 2 ||
-| Valfram Block || 3 || 
-| Prasinos Block || 4 ||
+| Tungsten Block || 2 || 10.0 || 22.0 || 0 || itself
+|-
+| Tungsten Carbide Block || 2 || 10 || 22.0 || 0 || itself
+|-
+| Tungsten Steel Block || 2 || 15 || 25.0 || 0 || itself
+|-
+| Valfram Block || 3 || 10.0 || 22.0 || 0 || itself
+|-
+| Prasinos Block || 4 || 18.0 || 32.0 || 0 || itself
 |}
 Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
 
