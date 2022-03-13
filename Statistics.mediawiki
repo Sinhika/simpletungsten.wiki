@@ -32,9 +32,9 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 |-
 | Valfram || DIAMOND || 1420 || 17 || 3 || 20 || valram ingot
 |-
-| Tungsten Steel || IRON || 1680 || 10 || 3 || 7 || ST  
+| Tungsten Steel || IRON || 1680 || 10 || 3 || 7 || tungsten steel ingot
 |-
-| Prasinos || NETHERITE || 2640 || 13 || 5 || 9 || ST  
+| Prasinos || NETHERITE || 2640 || 13 || 5 || 9 || prasinos ingot
 |}  
 
 ==Armor==
