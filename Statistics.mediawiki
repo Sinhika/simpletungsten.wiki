@@ -24,30 +24,30 @@ Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the
 
 ==Tools==
 {|
-! Material !! Mining Lv !! Uses !! Mining Speed !! Damage !! Enchant !! From
+! Material !! Mining Lv !! Uses !! Mining Speed !! Damage !! Enchant !! Repaired By
 |-
-| Tungsten ||2 [L2] || 1320 || x4.5 || 2 || 6 || ST  
+| Tungsten || IRON || 1320 || 4.5 || 2 || 6 || tungsten ingot
 |-
-|Tungsten Carbide || 2 || 1360 || x15 || 3 || 12 || ST  
+|Tungsten Carbide || IRON || 1360 || 15 || 3 || 12 || tungsten carbide ingot
 |-
-| Valfram || 3 || 1420 || x15 || 3 || 12 || ST  
+| Valfram || DIAMOND || 1420 || 17 || 3 || 20 || valram ingot
 |-
-| Tungsten Steel || 2 || 1680 || x10 || 3 || 8 || ST  
+| Tungsten Steel || IRON || 1680 || 10 || 3 || 7 || ST  
 |-
-| Prasinos || 4 || 2640 || x13 || 5 || 9 || ST  
+| Prasinos || NETHERITE || 2640 || 13 || 5 || 9 || ST  
 |}  
 
 ==Armor==
 {|
 !Material !! Ench !! Dur !! Helm Def !! Chest Def !! Leg Def !! Boot Def  
 |-
-| Tungsten || 8 || 24 || 1.5 || 2.0 || 1.5 || 1.5  
+| Tungsten || 8 || 24 || 3 || 4 || 3 || 3  
 |-
-| Tungsten Carbide || 12 || 26 || 2.0 || 3.0 || 2.5 || 2.0 (^)  
+| Tungsten Carbide || 12 || 26 || 4 || 6 || 5 || 4 (^)  
 |-
-| Valfram || 20 || 28 || 2.0 || 3.5 || 3.0 || 2.0 (^)  
+| Valfram || 20 || 28 || 4 || 7 || 6 || 4 (^)  
 |-
-| Tungsten Steel || 7 || 30 || 2.0 || 3.5 || 3.0 || 2.0  
+| Tungsten Steel || 7 || 30 || 4 || 7 || 6 || 4 (^)
 |-
-| Prasinos || 11 || 45 || 2.5 || 4.5 || 3.5 || 2.5  
+| Prasinos || 11 || 45 || 5 || 9 || 7 || 5 (^) 
 |}  
