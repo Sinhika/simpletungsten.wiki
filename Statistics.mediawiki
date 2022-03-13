@@ -1,3 +1,23 @@
+==Ores==
+{|
+!Ore !! Mining Level !! Hardness !! Resistance !! Light !! Veins per chunk !! Max Vein Size !! Min - Max Spawn Height !! Drops
+|-
+| Tungsten Ore || 2 || 
+|}  
+Mining levels: N/A=no pick needed, 0=wooden pick, 1=stone pick, 2=iron pick, 3=diamond pick 4+=modded picks.  
+
+==Blocks==
+{|
+!Block !! Mining Level !! Hardness !! Resistance !! Light !! Drops
+|-
+| Tungsten Block || 2 ||
+| Tungsten Carbide Block || 2 ||
+| Tungsten Steel Block || 2 ||
+| Valfram Block || 3 || 
+| Prasinos Block || 4 ||
+|}
+Raw metal blocks, bars, bricks, stairs, doors and brick slabs generally have the same stats as metal blocks.
+
 ==Tools==
 {|
 ! Material !! Mining Lv !! Uses !! Mining Speed !! Damage !! Enchant !! From
